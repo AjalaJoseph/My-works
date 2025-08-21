@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="en-us">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="This is the most easy and user friendly food order, where you can able to order for any of your desire food at just little price">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-SgOJa3DmI69IUzQ2PVdRZhwQ+dy64/BUtbMJw1MZ8t5HZApcHrRKUc4W0kG879m7" crossorigin="anonymous">
+    <link rel="icon" href="Asset/applejuice.jpg">    
+    <link rel="stylesheet" href="index.css">
+    <title>josefood kitchen</title>
+</head>
+<body class="back">
+    <div id="loader" class="loader">
+        <div class="spinner">
+            <img src="Asset/loading-removebg-preview.png"  alt="">
+        </div>
+    </div>
+    <div id="all">
+        <!-- first layer -->
+    <div class="container-fluid firstlayer" id="firstlayer">
+    <section id="first-section" class=" p-4 container  ">
+        <h1 class="head-1 font-1 text-center">welcome to <span>Josefood</span> food order website  </h1>
+        <div class="border-1 ">
+            <p class="text-break font-2 card-text ">we have different kind of foods, Drinks and desserts.with 
+                24/7 online supports service. you can order  food anywhere , anytime. feel free to take a look at our menu.</p>
+        </div>
+        <div class="d-flex justify-content-center">
+        <button class="bord btn " id="btn-1">Go to menu</button>
+        </div>
+    </section>
+    </div>
+    <!--menu section -->
+   
+    <div class="container-fluid food-back">
+    <section id="second-section" class="container-fluid section-2 ">
+        <div class="container-fluid menu-wrap">
+        <div class="menu-logo  ">
+        <div class="">
+            <img src="Asset/file_00000000cafc61f4aa3a3569104968c0.png" class=" w-22" alt=" logo image">
+        </div>
+        <div>
+            <input type="text" class=" w-10 px-2  border rounded-3 py-lg-2 py-sm-0" placeholder="search for food by name or price " id="input-field">
+        </div>
+        <div class="mt-4">
+           <span class="font-2  fs-5 border p-2 rounded-3 cart" id="cart">Your Cart<span class="fw-bold ">(</span><span id="cartcount" class="color-1">0</span><span class="fw-bold ">)</span>
+           </span>
+        </div>
+        </div>
+        </div>
+        <div class="pt-20 text-center ">
+            <a href="#STARTER" class="text-decoration-none a-1 mt-4">STARTER</a>
+             <a href="#food-1" class="text-decoration-none a-1">FOOD</a>
+              <a href="#PASTER" class="text-decoration-none a-1">PASTER</a>
+                <a href="#Drink" class="text-decoration-none a-1">DRINK</a>
+                <a href="#DESSERT" class="text-decoration-none a-1 ">DESSERTS</a>
+                 <a href="#smoothy" class="text-decoration-none a-1 a-2">SMOOTHIES</a>
+        </div>
+         <div class="">
+        <img src="Asset/go_to_top-removebg-preview.png" id="goto" width="40px" height="40px" alt="goto to icon">
+         </div>
+         <div>
+            <a href="https://wa.me/2349015017469" class="link">
+                <img src="Asset/chart-removebg-preview.png" width="64px" height="64px" alt="whatsapp image">
+            </a>
+         </div>
+        <!-- food list -->
+        <div class="container py-5">
+            <section id="STARTER" class="pb-3">
+            <h1 class="py-3 font-3">STARTER</h1>
+            <div class="row gy-4 gx-5">
+                <div class="col-lg-4 col-md-6 col-sm-12 " data-name="Humus" data-price="500" id="food">
+                    <div class="card food-wrap">
+                        <img src="Asset/download-2.jpg" alt="hhgh" class="card-img-top image-fluid img">
+                        <div class="card-body">
+                            <h3 class="card-title font-1 color-1">Humus</h3>
+                            <p class="card-text font-2">
+                                Mashed chicpeas blended with tahini come with bread
+                            </p>
+                            <div  class="card-flex ">
+                            <p class="card-text font-2">price : <span>&#8358 </span>500</p>
+                            <button class="border rounded-3 px-2 position-relative color-2" id="button" data-name="Humus" data-price="500" data-image="Asset/download-2.jpg">Add to cart</button>
+                            <button class="next-btn" id="remove-btn">Remove</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                 <div class="col-lg-4 col-md-6 col-sm-12" data-name="Hellim" data-price="500" id="food">
+                    <div class="card food-wrap">
+                        <img src="Asset/pide.jpeg" alt="hhgh" class=" card-img-top image-fluid img">
+                        <div class="card-body">
+                            <h3 class="card-title font-1 color-1">Hellim</h3>
+                            <p class="card-text font-2">
+                               Grilled halloumi served with saled. Comes with bread
+                            </p>
+                            <div  class="card-flex ">
+                            <p class="card-text font-2">price : <span>&#8358 </span>500</p>
+                            <button class=" border rounded-3 px-2 position-relative color-2" id="button" data-name="Hellim" data-price="500" data-image="Asset/pide.jpeg">Add to cart</button>
+                            <button class="next-btn" id="remove-btn">Remove</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col-lg-4 col-md-6 col-sm-12" data-name="Oven Boked Prawns" data-price="500" id="food">
+                    <div class="card food-wrap">
+                        <img src="Asset/food-1.jpg" alt="" class="card-img-top image-fluid img">
+                        <div class="card-body">
+                            <h3 class="card-title font-1 color-1">Oven Boked Prawns</h3>
+                            <p class="card-text font-2">
+                              Baked in tomato sauce. Comes with bread
+                            </p>
+                            <div  class="card-flex ">
+                            <p class="card-text font-2">price : <span>&#8358 </span>500</p>
+                            <button class="border  rounded-3 px-2 position-relative color-2" id="button" data-name="Oven Boked Prawns" data-price="500" data-image="Asset/food-1.jpg">Add to cart</button>
+                            <button class="next-btn" id="remove-btn">Remove</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12" data-name="Falafel" data-price="700" id="food">
+                    <div class="card food-wrap">
+                             <img src="Asset/download-6.jpg" alt="" class=" card-img-top image-fluid img-3">
+                        
+                        <div class="card-body">
+                            <h3 class="card-title font-1 color-1">Falafel</h3>
+                            <p class="card-text font-2">
+                              Deep fried patty made from chickpeas blended with spices.comes with chicken
+                            </p>
+                            <div  class="card-flex ">
+                            <p class="card-text font-2">price :<span>&#8358 </span> 700</p>
+                            <button class="border rounded-3 px-2 position-relative color-2" id="button" data-name="Falafel" data-price="700" data-image="Asset/download-6.jpg">Add to cart</button>
+                            <button class="next-btn" id="remove-btn">Remove</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12" data-name="Barbuny" data-price="600" id="food">
+                    <div class="card food-wrap">
+                        <img src="Asset/images-2.jpg" alt="" class=" d-block card-img-top image-fluid img-3">
+                     
+                        <div class="card-body">
+                            <h3 class="card-title font-1 color-1">Barbuny</h3>
+                            <p class="card-text font-2">
+                             Beans cooked in a tomato source served cold . comes with bread
+                            </p>
+                            <div  class="card-flex ">
+                            <p class="card-text font-2">price :<span>&#8358 </span> 600</p>
+                            <button class="border rounded-3 px-2 position-relative color-2" id="button" data-name="Barbuny" data-price="600" data-image="Asset/images-2.jpg">Add to cart</button>
+                            <button class="next-btn" id="remove-btn">Remove</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12" data-name="Tabbouleh" data-price="800" id="food">
+                    <div class="card food-wrap">
+                         <img src="Asset/super-easy-tabbouleh-82002-1.jpeg" alt="" class=" card-img-top image-fluid img">
+                        <div class="card-body">
+                            <h3 class="card-title font-1 color-1">Tabbouleh</h3>
+                            <p class="card-text font-2 text-break">
+                             Vegetarin salad with bulgur, tomatoes, finely chopped pepper, parsley mint and spring onion
+                             dressed with salad oil 
+                            </p>
+                            <div  class="card-flex ">
+                            <p class="card-text font-2">price :<span>&#8358 </span> 800</p>
+                            <button class="border rounded-3 px-2 color-2 position-relative" id="button" data-name="Tabbouleh" data-price="800" data-image="Asset/super-easy-tabbouleh-82002-1.jpeg">Add to cart</button>
+                            <button class="next-btn " id="remove-btn">Remove</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12" data-name="Gai Stay" data-price="900" id="food">
+                    <div class="card food-wrap">
+                       <img src="Asset/download-15.jpg" alt="" class="card-img-top image-fluid img">
+                        
+                        <div class="card-body">
+                            <h3 class="card-title font-1 color-1">Gai Stay</h3>
+                            <p class="card-text font-2 text-break">
+                              chicken satay. Marinated strips of chickenon bamboo
+                              skewer chargrilled. Served with peanuut
+                            </p>
+                            <div  class="card-flex ">
+                            <p class="card-text font-2">price :<span>&#8358 </span> 900</p>
+                            <button class="border rounded-3 px-2 color-2 position-relative" id="button" data-name="Gai Stay" data-price="900" data-image="Asset/download-15.jpg">Add to cart</button>
+                            <button class="next-btn " id="remove-btn">Remove</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12" data-name="chips" data-price="300" id="food">
+                    <div class="card food-wrap">
+                          <img src="Asset/images-3.jpg" alt="Chips" class="card-img-top image-fluid img-4">
+                        <div class="card-body">
+                            <h3 class="card-title font-1 color-1">Chips</h3>
+                            <p class="card-text font-2 text-break">
+                             Fried chips with optional sauce
+                            </p>
+                            <div  class="card-flex ">
+                            <p class="card-text font-2">price :<span>&#8358 </span>300</p>
+                            <button class="border rounded-3 px-2 color-2 position-relative" id="button" data-name="Chips" data-price="300" data-image="Asset/images-3.jpg">Add to cart</button>
+                            <button class="next-btn " id="remove-btn">Remove</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12" data-name="lentils soup" data-price="700" id="food">
+                    <div class="card food-wrap">
+                            <img src="Asset/Spiced-lentil-soup-e1459600874535.jpg" alt="Chips" class="card-img-top image-fluid img-2">
+                        <div class="card-body">
+                            <h3 class="card-title font-1 color-1">Lentil Soup</h3>
+                            <p class="card-text font-2 text-break">
+                                Red lentils, carrots and leeks. It's low in calories
+                            </p>
+                            <div  class="card-flex ">
+                            <p class="card-text font-2">price :<span>&#8358 </span>700</p>
+                            <button class="border rounded-3 px-2 color-2 position-relative" id="button" data-name="Lentil soup" data-price="700" data-image="Asset/Spiced-lentil-soup-e1459600874535.jpg">Add to cart</button>
+                            <button class="next-btn " id="remove-btn">Remove</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section id="food-1"  class="pb-3">
+                <h1 class="font-3 pb-3">Food</h1>
+            <div class="row gy-4 gx-5">
+                <div class="col-lg-4 col-md-6 col-sm-12" data-name="Hamburger" data-price="1000" id="food">
+                    <div class="card food-wrap">
+                        <img src="Asset/photo-1571091718767-18b5b1457add.jpeg" alt="Hamburger" class="card-img-top image-fluid img-2">
+                        <div class="card-body">
+                            <h3 class="card-title font-1 color-1">Hamburger</h3>
+                            <p class="card-text font-2 text-break">
+                                Two fresh high-quanlity beef patties hot off the grill, on a soft, toasted bun.
+                            </p>
+                            <div  class="card-flex ">
+                            <p class="card-text font-2">price :<span>&#8358 </span>1000</p>
+                            <button class="border rounded-3 px-2 color-2 position-relative" id="button" data-name="Hamburger" data-price="1000" data-image="Asset/photo-1571091718767-18b5b1457add.jpeg">Add to cart</button>
+                            <button class="next-btn " id="remove-btn">Remove</button>
+                            </div>
+                    </div>
+                </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12" data-name="Cheese Burger" data-price="800" id="food">
+                    <div class="card food-wrap">
+                        <img src="Asset/photo-1568901346375-23c9450c58cd.jpeg" alt="cheese Burger" class="card-img-top image-fluid img-2">
+                        <div class="card-body">
+                            <h3 class="card-title font-1 color-1">Cheese Burger</h3>
+                            <p class="card-text font-2 text-break">
+                                Two-party Burger with two slices of melted American cheese added
+                            </p>
+                            <div  class="card-flex ">
+                            <p class="card-text font-2">price :<span>&#8358 </span>800</p>
+                            <button class="border rounded-3 px-2 color-2 position-relative" id="button" data-name="Cheese Burger" data-price="800" data-image="Asset/photo-1568901346375-23c9450c58cd.jpeg">Add to cart</button>
+                            <button class="next-btn " id="remove-btn">Remove</button>
+                            </div>
+                    </div>
+                </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12" data-name="Doner Kebob" data-price="2000" id="food">
+                    <div class="card food-wrap">
+                        <img src="Asset/8828868.jpeg" alt="Hamburger" class="card-img-top image-fluid img">
+                        <div class="card-body">
+                            <h3 class="card-title font-1 color-1">Doner Kebob</h3>
+                            <p class="card-text font-2 text-break">
+                               A typical Kebob consists of bread stuffed with doner meat shavings,
+                               lettuce, sliced tomato and onions
+                            </p>
+                            <div  class="card-flex ">
+                            <p class="card-text font-2">price :<span>&#8358 </span>2000</p>
+                            <button class="border rounded-3 px-2 color-2 position-relative" id="button" data-name="Doner Kebob" data-price="2000" data-image="Asset/8828868.jpeg">Add to cart</button>
+                            <button class="next-btn " id="remove-btn">Remove</button>
+                            </div>
+                    </div>
+                </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12" data-name="Kofta Kebab" data-price="1500" id="food">
+                    <div class="card food-wrap">
+                        <img src="Asset/image-cake-desktop.jpg" alt="Hamburger" class="card-img-top image-fluid img">
+                        <div class="card-body">
+                            <h3 class="card-title font-1 color-1">Kofta Kebab</h3>
+                            <p class="card-text font-2 text-break">
+                               consists of bread stuffed with lettuce, sliced tomato and onions!
+                            </p>
+                            <div  class="card-flex ">
+                            <p class="card-text font-2">price :<span>&#8358 </span>1500</p>
+                            <button class="border rounded-3 px-2 color-2 position-relative" id="button" data-name="Kofta Kebab" data-price="1500" data-image="Asset/image-cake-desktop.jpg">Add to cart</button>
+                            <button class="next-btn " id="remove-btn">Remove</button>
+                            </div>
+                    </div>
+                </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12" data-name="Hot Dog" data-price="700" id="food">
+                    <div class="card food-wrap">
+                        <img src="Asset/20151023095415_10r.jpg" alt="Hamburger" class="card-img-top image-fluid img">
+                        <div class="card-body">
+                            <h3 class="card-title font-1 color-1">Hot Dog</h3>
+                            <p class="card-text font-2 text-break">
+                                Our All-beef Hotdog, topped with a sliced of melted American cheese.
+                            </p>
+                            <div  class="card-flex ">
+                            <p class="card-text font-2">price :<span>&#8358 </span>700</p>
+                            <button class="border rounded-3 px-2 color-2 position-relative" id="button" data-name="Hot Dog" data-price="700" data-image="Asset/20151023095415_10r.jpg">Add to cart</button>
+                            <button class="next-btn " id="remove-btn">Remove</button>
+                            </div>
+                    </div>
+                </div>
+                </div>
+                 <div class="col-lg-4 col-md-6 col-sm-12" data-name="Veggie Sandwich" data-price="600" id="food">
+                    <div class="card food-wrap">
+                        <img src="Asset/image-brownie-desktop.jpg" alt="Hamburger" class="card-img-top image-fluid img-5">
+                        <div class="card-body">
+                            <h3 class="card-title font-1 color-1">Veggie Sandwich</h3>
+                            <p class="card-text font-2 text-break">
+                              A layer of avocado, diced tomatoes, cucumber slices, bell pepper strips, lettuce,
+                              mashrooms and mozzarella cheese slices
+                            </p>
+                            <div  class="card-flex ">
+                            <p class="card-text font-2">price :<span>&#8358 </span>600</p>
+                            <button class="border rounded-3 px-2 color-2 position-relative" id="button" data-name="Veggie Sandwich" data-price="600" data-image="Asset/image-brownie-desktop.jpg">Add to cart</button>
+                            <button class="next-btn " id="remove-btn">Remove</button>
+                            </div>
+                    </div>
+                </div>
+                </div>
+                 <div class="col-lg-4 col-md-6 col-sm-12" data-name="Pepperphoni pizza" data-price="1200" id="food">
+                    <div class="card food-wrap">
+                        <img src="Asset/photo-1458642849426-cfb724f15ef7.jpeg" alt="Hamburger" class="card-img-top image-fluid img-5">
+                        <div class="card-body">
+                            <h3 class="card-title font-1 color-1">Pepperphoni Pizza
+                            </h3>
+                            <p class="card-text font-2 text-break">
+                             The Pepperphoni pizza is topped with meat-free <mark>pepperphoni</mark>
+                             made from pea protain
+                            </p>
+                            <div  class="card-flex ">
+                            <p class="card-text font-2">price :<span>&#8358 </span>1200</p>
+                            <button class="border rounded-3 px-2 color-2 position-relative" id="button" data-name="Pepperphoni Pizza" data-price="1200" data-image="Asset/photo-1458642849426-cfb724f15ef7.jpeg">Add to cart</button>
+                            <button class="next-btn " id="remove-btn">Remove</button>
+                            </div>
+                    </div>
+                </div>
+                </div>
+                 <div class="col-lg-4 col-md-6 col-sm-12" data-name="chicken Sandwich" data-price="2500" id="food">
+                    <div class="card food-wrap">
+                        <img src="Asset/food-7.jpg" alt="Hamburger" class="card-img-top image-fluid img-5">
+                        <div class="card-body">
+                            <h3 class="card-title font-1 color-1">Chicken Sandwich
+                            </h3>
+                            <p class="card-text font-2 text-break">
+                             consists of boneless, skinless chicken breast serve between sliced
+                             bread, with pickles and tomatoes
+                            </p>
+                            <div  class="card-flex ">
+                            <p class="card-text font-2">price :<span>&#8358 </span>2500</p>
+                            <button class="border rounded-3 px-2 color-2 position-relative" id="button" data-name="Chicken Sandwich" data-price="2500" data-image="Asset/food-7.jpg">Add to cart</button>
+                            <button class="next-btn " id="remove-btn">Remove</button>
+                            </div>
+                    </div>
+                </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12" data-name="Salmon fish" data-price="3500" id="food">
+                    <div class="card food-wrap">
+                        <img src="Asset/Thai-Chili-Glazed-Salmon-2-760x519.jpg" alt="Salmon fish" class="card-img-top image-fluid img-2">
+                        <div class="card-body">
+                            <h3 class="card-title font-1 color-1">Salmon Fish
+                            </h3>
+                            <p class="card-text font-2 text-break">
+                                Two slice of salmo fish with chips or salad
+                            </p>
+                            <div  class="card-flex ">
+                            <p class="card-text font-2">price :<span>&#8358 </span>3500</p>
+                            <button class="border rounded-3 px-2 color-2 position-relative" id="button" data-name="Salmon Fish" data-price="3500" data-image="Asset/Thai-Chili-Glazed-Salmon-2-760x519.jpg">Add to cart</button>
+                            <button class="next-btn " id="remove-btn">Remove</button>
+                            </div>
+                    </div>
+                </div>
+                </div>
+            </div>
+            </section>
+            <section id="PASTER" class="pb-3">
+                <h1  class="font-3 py-3">PASTA</h1>
+                <div class="row gy-4 gx-5">
+                    <div class="col-lg-4 col-md-6 col-sm-12" data-name="Spaghetti Carbonora" data-price="1000" id="food">
+                    <div class="card food-wrap">
+                        <img src="Asset/spaghetti-carbonara-01.jpg" alt="Spaghetti" class="card-img-top image-fluid img-2">
+                        <div class="card-body">
+                            <h3 class="card-title font-1 color-1">Spaghetti Carbonora</h3>
+                            <p class="card-text font-2 text-break">
+                                Served with garlic bread
+                            </p>
+                            <div  class="card-flex ">
+                            <p class="card-text font-2">price :<span>&#8358 </span>1000</p>
+                            <button class="border rounded-3 px-2 color-2 position-relative" id="button" data-name="Spaghetti Carbonora" data-price="1000" data-image="Asset/spaghetti-carbonara-01.jpg">Add to cart</button>
+                            <button class="next-btn " id="remove-btn">Remove</button>
+                            </div>
+                    </div>
+                </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12" data-name="Tagliatelle" data-price="1200" id="food">
+                    <div class="card food-wrap">
+                        <img src="Asset/food-15.jpg" alt="Spaghetti" class="card-img-top image-fluid img-2">
+                        <div class="card-body">
+                            <h3 class="card-title font-1 color-1">Tagliatelle</h3>
+                            <p class="card-text font-2 text-break">
+                                Served with garlic bread
+                            </p>
+                            <div  class="card-flex ">
+                            <p class="card-text font-2">price :<span>&#8358 </span>1200</p>
+                            <button class="border rounded-3 px-2 color-2 position-relative" id="button" data-name="Tagliatelle" data-price="1200" data-image="Asset/food-15.jpg">Add to cart</button>
+                            <button class="next-btn " id="remove-btn">Remove</button>
+                            </div>
+                    </div>
+                </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12" data-name="Penne all'arrabbiata" data-price="600" id="food">
+                    <div class="card food-wrap">
+                        <img src="Asset/food-9.jpg" alt="Spaghetti" class="card-img-top image-fluid img-2">
+                        <div class="card-body">
+                            <h3 class="card-title font-1 color-1">Penne all'arrabbiata</h3>
+                            <p class="card-text font-2 text-break">
+                                Served with garlic bread
+                            </p>
+                            <div  class="card-flex ">
+                            <p class="card-text font-2">price :<span>&#8358 </span>600</p>
+                            <button class="border rounded-3 px-2 color-2 position-relative" id="button" data-name="Penne all'arrabbiata" data-price="600" data-image="Asset/food-9.jpg">Add to cart</button>
+                            <button class="next-btn " id="remove-btn">Remove</button>
+                            </div>
+                    </div>
+                </div>
+                </div>
+                 <div class="col-lg-4 col-md-6 col-sm-12" data-name="Green Penne Speck and double cream" data-price="1600" id="food">
+                    <div class="card food-wrap">
+                        <img src="Asset/food-17.jpg" alt="Spaghetti" class="card-img-top image-fluid img-2">
+                        <div class="card-body">
+                            <h3 class="card-title font-1 color-1 text-break">Green Penne Speck and double Cream</h3>
+                            <p class="card-text font-2 text-break">
+                                Served with garlic bread
+                            </p>
+                            <div  class="card-flex ">
+                            <p class="card-text font-2">price :<span>&#8358 </span>1600</p>
+                            <button class="border rounded-3 px-2 color-2 position-relative" id="button" data-name="Green Speck" data-price="1600" data-image="Asset/food-17.jpg">Add to cart</button>
+                            <button class="next-btn " id="remove-btn">Remove</button>
+                            </div>
+                    </div>
+                </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12" data-name="Penne with cheese sauce" data-price="2600" id="food">
+                    <div class="card food-wrap">
+                        <img src="Asset/Homemade-Roasted-Garlic-and-Basil-Baked-Penne-7.jpg" alt="Spaghetti" class="card-img-top image-fluid img-2">
+                        <div class="card-body">
+                            <h3 class="card-title font-1 color-1 text-break">Penne with cheese sauce</h3>
+                            <p class="card-text font-2 text-break">
+                                Served with garlic bread
+                            </p>
+                            <div  class="card-flex ">
+                            <p class="card-text font-2">price :<span>&#8358 </span>2600</p>
+                            <button class="border rounded-3 px-2 color-2 position-relative" id="button" data-name="Penne with cheese" data-price="2600" data-image="Asset/Homemade-Roasted-Garlic-and-Basil-Baked-Penne-7.jpg">Add to cart</button>
+                            <button class="next-btn " id="remove-btn">Remove</button>
+                            </div>
+                    </div>
+                </div>
+                </div>
+                 <div class="col-lg-4 col-md-6 col-sm-12" data-name="Butchies" data-price="2400" id="food">
+                    <div class="card food-wrap">
+                        <img src="Asset/Butchies-2.jpg" alt="Spaghetti" class="card-img-top image-fluid img-4">
+                        <div class="card-body">
+                            <h3 class="card-title font-1 color-1 text-break">Butchies</h3>
+                            <p class="card-text font-2 text-break">
+                                Served with garlic bread
+                            </p>
+                            <div  class="card-flex ">
+                            <p class="card-text font-2">price :<span>&#8358 </span>2400</p>
+                            <button class="border rounded-3 px-2 color-2 position-relative" id="button" data-name="Butchies" data-price="2400" data-image="Asset/Butchies-2.jpg">Add to cart</button>
+                            <button class="next-btn " id="remove-btn">Remove</button>
+                            </div>
+                    </div>
+                </div>
+                </div>
+                </div>
+            </section>
+            <section id="Drink" class="pb-3">
+                <h1 class="font-3 py-3">DRINK</h1>
+                <div class="row gy-4 gx-5">
+                    <div class="col-lg-4 col-md-6 col-sm-12" data-name="Apple juice" data-price="3000" id="food">
+                    <div class="card food-wrap">
+                        <img src="Asset/applejuice.jpg" alt="apple juice" class="card-img-top image-fluid img-2">
+                        <div class="card-body">
+                            <h3 class="card-title font-1 color-1">Apple juice</h3>
+                            <p class="card-text font-2 text-break">
+                                A fresh glass of apple juice
+                            </p>
+                            <div  class="card-flex ">
+                            <p class="card-text font-2">price :<span>&#8358 </span>3000</p>
+                            <button class="border rounded-3 px-2 color-2 position-relative" id="button" data-name="Apple juice" data-price="3000" data-image="Asset/applejuice.jpg">Add to cart</button>
+                            <button class="next-btn " id="remove-btn">Remove</button>
+                            </div>
+                    </div>
+                </div>
+                </div>
+                 <div class="col-lg-4 col-md-6 col-sm-12" data-name="orange juice" data-price="3000" id="food">
+                    <div class="card food-wrap">
+                        <img src="Asset/orange-juice-1296x728-feature.jpg" alt="Orange juice" class="card-img-top image-fluid img-2">
+                        <div class="card-body">
+                            <h3 class="card-title font-1 color-1">Orange juice</h3>
+                            <p class="card-text font-2 text-break">
+                                A fresh glass of orange juice
+                            </p>
+                            <div  class="card-flex ">
+                            <p class="card-text font-2">price :<span>&#8358 </span>3000</p>
+                            <button class="border rounded-3 px-2 color-2 position-relative" id="button" data-name="orange juice" data-price="3000" data-image="Asset/orange-juice-1296x728-feature.jpg">Add to cart</button>
+                            <button class="next-btn " id="remove-btn">Remove</button>
+                            </div>
+                    </div>
+                </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12" data-name="Pineapple juice" data-price="3000" id="food">
+                    <div class="card food-wrap">
+                        <img src="Asset/pineapple-drink-500x500.jpg" alt="Orange juice" class="card-img-top image-fluid img-2">
+                        <div class="card-body">
+                            <h3 class="card-title font-1 color-1">pineapple juice</h3>
+                            <p class="card-text font-2 text-break">
+                                A fresh glass of pineapple juice
+                            </p>
+                            <div  class="card-flex ">
+                            <p class="card-text font-2">price :<span>&#8358 </span>3000</p>
+                            <button class="border rounded-3 px-2 color-2 position-relative" id="button" data-name="Pineapple juice" data-price="3000" data-image="Asset/pineapple-drink-500x500.jpg">Add to cart</button>
+                            <button class="next-btn " id="remove-btn">Remove</button>
+                            </div>
+                    </div>
+                </div>
+                </div>
+                 <div class="col-lg-4 col-md-6 col-sm-12" data-name="peach juice" data-price="4000" id="food">
+                    <div class="card food-wrap">
+                        <img src="Asset/39e6047b0724b2086c5394d9bccff0c6.jpg" alt="Orange juice" class="card-img-top image-fluid img-2">
+                        <div class="card-body">
+                            <h3 class="card-title font-1 color-1">peach juice</h3>
+                            <p class="card-text font-2 text-break">
+                                A fresh glass of peach juice
+                            </p>
+                            <div  class="card-flex ">
+                            <p class="card-text font-2">price :<span>&#8358 </span>4000</p>
+                            <button class="border rounded-3 px-2 color-2 position-relative" id="button" data-name="peach juice" data-price="4000" data-image="Asset/39e6047b0724b2086c5394d9bccff0c6.jpg">Add to cart</button>
+                            <button class="next-btn " id="remove-btn">Remove</button>
+                            </div>
+                    </div>
+                </div>
+                </div>
+                 <div class="col-lg-4 col-md-6 col-sm-12" data-name="Beer" data-price="4000" id="food">
+                    <div class="card food-wrap">
+                        <img src="Asset/1440x810_cmsv2_becaff49-2b06-5659-9cd3-a6eeefadcde4-4603882.jpg" alt="Orange juice" class="card-img-top image-fluid img-5">
+                        <div class="card-body">
+                            <h3 class="card-title font-1 color-1">Beer</h3>
+                            <p class="card-text font-2 text-break">
+                              Different kinds of beers: Corona, Estralla, Peroni, Nastro Azzurro, Camden, Pale Ale, ...
+                            </p>
+                            <div  class="card-flex ">
+                            <p class="card-text font-2">price :<span>&#8358 </span>4000</p>
+                            <button class="border rounded-3 px-2 color-2 position-relative" id="button" data-name="Beer" data-price="4000" data-image="Asset/1440x810_cmsv2_becaff49-2b06-5659-9cd3-a6eeefadcde4-4603882.jpg">Add to cart</button>
+                            <button class="next-btn " id="remove-btn">Remove</button>
+                            </div>
+                    </div>
+                </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12" data-name="wine" data-price="7000" id="food">
+                    <div class="card food-wrap">
+                        <img src="Asset/wine_rj1ulo.jpg" alt="Orange juice" class="card-img-top image-fluid img-3">
+                        <div class="card-body">
+                            <h3 class=" font-1 color-1">wine</h3>
+                            <p class="card-text font-2 text-break">
+                              Different kinds of wines: Shiraz, Cabernet Sauvignon, Merlot, Pinot Noir, Malbec ...
+                            </p>
+                            <div  class="card-flex ">
+                            <p class="card-text font-2">price :<span>&#8358 </span>7000</p>
+                            <button class="border rounded-3 px-2 color-2 position-relative" id="button" data-name="wine" data-price="7000" data-image="Asset/wine_rj1ulo.jpg">Add to cart</button>
+                            <button class="next-btn " id="remove-btn">Remove</button>
+                            </div>
+                    </div>
+                </div>
+                </div>
+                </div>
+            </section>
+            <section id="DESSERT" class="pb-3">
+                <h1  class="font-3 py-3">DESSERT</h1>
+                <div class="row gy-4 gx-5">
+                    <div class="col-lg-4 col-md-6 col-sm-12" data-name="Tiramisu" data-price="1000" id="food">
+                    <div class="card food-wrap">
+                        <img src="Asset/tiramisu-mixed-berry-trifle.ashx.jpg" alt="" class="card-img-top image-fluid img">
+                        <div class="card-body">
+                            <h3 class="card-title font-1 color-1">Tiramisu</h3>
+                            <p class="card-text font-2 text-break">
+                                Layered with a whipped mixture of eggs, suger and mascarpone
+                                cheese, flavoured with cocoa.
+                            </p>
+                            <div  class="card-flex ">
+                            <p class="card-text font-2">price :<span>&#8358 </span>1000</p>
+                            <button class="border rounded-3 px-2 color-2 position-relative" id="button" data-name="Tiramisu" data-price="1000" data-image="Asset/tiramisu-mixed-berry-trifle.ashx.jpg">Add to cart</button>
+                            <button class="next-btn " id="remove-btn">Remove</button>
+                            </div>
+                    </div>
+                </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12" data-name="Raspberry cheese" data-price="3500" id="food">
+                    <div class="card food-wrap">
+                        <img src="Asset/raspberry-cheesecake-with-grand-marnier.jpeg" alt="" class="card-img-top image-fluid img">
+                        <div class="card-body">
+                            <h3 class="card-title font-1 color-1">Raspberry Cheese Cake</h3>
+                            <p class="card-text font-2 text-break">
+                                It tastes of the cream cheese, a perfect balance of tangines
+                                from the cream .
+                            </p>
+                            <div  class="card-flex ">
+                            <p class="card-text font-2">price :<span>&#8358 </span>3500</p>
+                            <button class="border rounded-3 px-2 color-2 position-relative" id="button" data-name="Raspberry Cheese Cake" data-price="3500" data-image="Asset/raspberry-cheesecake-with-grand-marnier.jpeg">Add to cart</button>
+                            <button class="next-btn " id="remove-btn">Remove</button>
+                            </div>
+                    </div>
+                </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12" data-name="Baklava" data-price="3200" id="food">
+                    <div class="card food-wrap">
+                        <img src="Asset/image-baklava-desktop.jpg" alt="" class="card-img-top image-fluid img">
+                        <div class="card-body">
+                            <h3 class="card-title font-1 color-1">Baklava</h3>
+                            <p class="card-text font-2 text-break">
+                               It is a rich, Sweet dessert pastry made of layers of filo filled
+                                with chopped nuts and sweetness
+                            </p>
+                            <div  class="card-flex ">
+                            <p class="card-text font-2">price :<span>&#8358 </span>3200</p>
+                            <button class="border rounded-3 px-2 color-2 position-relative" id="button" data-name="Baklava" data-price="3200" data-image="Asset/image-baklava-desktop.jpg">Add to cart</button>
+                            <button class="next-btn " id="remove-btn">Remove</button>
+                            </div>
+                    </div>
+                </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12" data-name="chocolate Cake" data-price="2000" id="food">
+                    <div class="card food-wrap">
+                        <img src="Asset/food-19.jpg" alt="" class="card-img-top image-fluid img">
+                        <div class="card-body">
+                            <h3 class="card-title font-1 color-1">Chocolate Cake</h3>
+                            <p class="card-text font-2 text-break">
+                               It is prepared with full chocolate in every bits and pieces you can get the taste of chocolate
+                            </p>
+                            <div  class="card-flex ">
+                            <p class="card-text font-2">price :<span>&#8358 </span>2000</p>
+                            <button class="border rounded-3 px-2 color-2 position-relative" id="button" data-name="Chocolate cake" data-price="2000" data-image="Asset/food-19.jpg">Add to cart</button>
+                            <button class="next-btn " id="remove-btn">Remove</button>
+                            </div>
+                    </div>
+                </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12" data-name="Carrot cake" data-price="2700" id="food">
+                    <div class="card food-wrap">
+                        <img src="Asset/food-20.jpg" alt="" class="card-img-top image-fluid img-2">
+                        <div class="card-body">
+                            <h3 class="card-title font-1 color-1">Carrot Cake</h3>
+                            <p class="card-text font-2 text-break">
+                               Carrot cake is a sweet and moist spice cake, full of cut carrots and toasted nuts
+                            </p>
+                            <div  class="card-flex ">
+                            <p class="card-text font-2">price :<span>&#8358 </span>2700</p>
+                            <button class="border rounded-3 px-2 color-2 position-relative" id="button" data-name="Carrot Cake" data-price="2700" data-image="Asset/food-20.jpg">Add to cart</button>
+                            <button class="next-btn " id="remove-btn">Remove</button>
+                            </div>
+                    </div>
+                </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12" data-name="English Custard" data-price="1400" id="food">
+                    <div class="card food-wrap">
+                        <img src="Asset/custardtart_83910_16x9.jpg" alt="" class="card-img-top image-fluid img-2">
+                        <div class="card-body">
+                            <h3 class="card-title font-1 color-1">English Custard</h3>
+                            <p class="card-text font-2 text-break">
+                             It is smooth, creamy, gently sweet, a little eggy and del;icious
+                            </p>
+                            <div  class="card-flex ">
+                            <p class="card-text font-2">price :<span>&#8358 </span>1400</p>
+                            <button class="border rounded-3 px-2 color-2 position-relative" id="button" data-name="English Custard" data-price="1400" data-image="Asset/custardtart_83910_16x9.jpg">Add to cart</button>
+                            <button class="next-btn " id="remove-btn">Remove</button>
+                            </div>
+                    </div>
+                </div>
+                </div>
+                </div>
+            </section>
+            <section id="smoothy" class="pb-4">
+                 <h1  class="font-3 py-3">SMOOTHIES</h1>
+                <div class="row gy-4 gx-5">
+                     <div class="col-lg-4 col-md-6 col-sm-12" data-name="Strawberry and Bannana" data-price="1900" id="food">
+                     <div class="card food-wrap">
+                        <img src="Asset/Strawberry-Banana-Protein-Smoothie-1.jpg" alt="" class="card-img-top image-fluid img">
+                        <div class="card-body">
+                            <h3 class="card-title font-1 color-1">Strawberry and Bannana</h3>
+                            <p class="card-text font-2 text-break">
+                              Strawberry and Bannana .
+                            </p>
+                            <div  class="card-flex ">
+                            <p class="card-text font-2">price :<span>&#8358 </span>1900</p>
+                            <button class="border rounded-3 px-2 color-2 position-relative" id="button" data-name="Strawberry and Bannana" data-price="1900" data-image="Asset/Strawberry-Banana-Protein-Smoothie-1.jpg">Add to cart</button>
+                            <button class="next-btn " id="remove-btn">Remove</button>
+                            </div>
+                    </div>
+                </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12" data-name="pineapple, Bannana and Coconut" data-price="3000" id="food">
+                     <div class="card food-wrap">
+                        <img src="Asset/depositphotos_67540241-Pineapple-Banana-Coconut-Turmeric-and-Chia-Seed-Smoothies.jpg" alt="" class="card-img-top image-fluid img">
+                        <div class="card-body">
+                            <h3 class="card-title font-1 color-1">Pineapple, Bannana, and Coconut</h3>
+                            <p class="card-text font-2 text-break">
+                              Pineapple, Bannana, and Coconut
+                            </p>
+                            <div  class="card-flex ">
+                            <p class="card-text font-2">price :<span>&#8358 </span>3000</p>
+                            <button class="border rounded-3 px-2 color-2 position-relative" id="button" data-name="pineapple, Bannana, and Coconut" data-price="3000" data-image="Asset/depositphotos_67540241-Pineapple-Banana-Coconut-Turmeric-and-Chia-Seed-Smoothies.jpg">Add to cart</button>
+                            <button class="next-btn " id="remove-btn">Remove</button>
+                            </div>
+                    </div>
+                </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12" data-name="Blueberry, Raspberry, mango" data-price="8000" id="food">
+                     <div class="card food-wrap">
+                        <img src="Asset/Wild-Blue-Smoothie-online-feature2.jpg" alt="" class="card-img-top image-fluid img">
+                        <div class="card-body">
+                            <h3 class="card-title font-1 color-1">Blueberry, Raspberry, mango, etc</h3>
+                            <p class="card-text font-2 text-break">
+                              Blueberry, Raspberry, mango and apple
+                            </p>
+                            <div  class="card-flex ">
+                            <p class="card-text font-2">price :<span>&#8358 </span>8000</p>
+                            <button class="border rounded-3 px-2 color-2 position-relative" id="button" data-name="Blueberry, Raspberry,mango" data-price="8000" data-image="Asset/Wild-Blue-Smoothie-online-feature2.jpg">Add to cart</button>
+                            <button class="next-btn " id="remove-btn">Remove</button>
+                            </div>
+                    </div>
+                </div>
+                </div>
+                </div>
+            </section>
+        </div>
+    </section>
+    </div>
+    <!-- order display  -->
+     <div class="container-fluid order" id="order">
+       <div class="container-fluid order-2">
+        <div class="container pb-4">
+             <div class="backpay mt-4">
+            <button class="btn border bg-primary border-primary text-white" id="backbutton">Back</button>
+            <button class="btn border bg-success border-success text-white" id="confirm">Confirm</button>
+        </div>
+        </div>
+       </div>
+            <p id="totalprice" class="mt-6 pt-6"></p>
+            <div class="container">
+        <div id="orderdisplay" class="row gy-3 gx-4 pb-3">
+        </div>
+        </div>
+        </div>
+     <!-- payment overlay -->
+        <div class="paymentform container-fluid" id="overlay">
+            <button class="btn border rounded-circle bg-danger border-danger p-1 position-absolute text-white ms-6 " id="overlayremove">X</button>
+            <form class="input" id="userform">
+                
+                <label for="name" class="pb-1 color-1">Name</label>
+                <input type="text" class="form-control input-1" placeholder="Enter your full name" required>
+                <label for="#" class="pb-1 pt-2 color-1">Address</label>
+                <input type="text"  class="form-control input-1" placeholder="Your house address" required>
+                <label for="#" class="pb-1 color-1 pt-2">Payment code</label>
+                <input type="password"  class="form-control input-1" placeholder="Enter any code" required>
+                <button type="submit" class="mt-3 btn border bg-success text-white border-success" id="overlaybtn">Pay</button>
+            </form>
+        </div>
+        
+        </div>
+    <script src="index.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js" integrity="sha384-k6d4wzSIapyDyv1kpU366/PK5hCdSbCRGRCMv+eplOQJWyd1fbcAu9OCUj5zNLiq" crossorigin="anonymous"></script>
+</body>
+</html>
